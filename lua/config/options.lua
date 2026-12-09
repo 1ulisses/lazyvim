@@ -4,3 +4,4 @@
 
 vim.g.snacks_animate = false
 vim.o.winborder = "solid"
+vim.g.python3_host_prog = "/home/srch/.config/venv/bin/python3"
